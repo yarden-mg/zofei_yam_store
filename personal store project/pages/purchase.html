@@ -1,0 +1,61 @@
+﻿<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8" />
+    <title></title>
+    <link href="../styles/style.css" rel="stylesheet" />
+</head>
+<body>
+
+    <table id="ruler" style="vertical-align: middle;">
+        <tr>
+            <td class="page" style="width: 15%; padding: 0;">
+                <img src="../images/logo.png" style="width: 40%; margin: 0;"/>
+            </td>
+            <td id="purchase" style=""><a href="../pages/catalog.html" class="rulerText">Catalog</a></td>
+            <td class="page" style="width: 15%; padding: 0; opacity: 0;"><img src="../images/logo.png" style="width: 40%; margin: 0; " /></td>
+        </tr>
+    </table>
+    <h1 style="text-align: center; font-family:'HarmonyOS Sans SC'; font-size: 50px;">Purchase form</h1>
+    <form class="form" method="get" action="../index.html">
+
+        <label style="width:100%" for="Name">Name: </label>
+        <input style="width:100%" type="text" name="name" id="" />
+        <br />
+        <label style="width:100%" for="birthDate">Birth Date: </label>
+        <input style="width:100%" type="datetime-local" name="birthDate" id="" />
+        <br />
+        <label style="width:100%" for="paymentMethod">Payment Method:</label>
+        <br />
+        <label style="width:100%" for="radio" id="PayPal" name="paymentMethod" value="paypal">
+            <input type="radio" name="paymentMethod" id="" value="paypal" />PayPal
+        </label> &nbsp;
+        <label style="width:100%" for="radio" id="CreditCard" name="paymentMethod" value="creditCard">
+            <input type="radio" name="paymentMethod" id="" value="creditCard" />Credit Card
+        </label> &nbsp;
+        <label style="width:100%" for="radio" id="Cash" name="paymentMethod" value="cash">
+            <input type="radio" name="paymentMethod" id="" value="cash" />Cash
+        </label>
+        <br />
+        <label style="width:100%" for="delivery">Delivery options: </label>
+
+        <select style="width:100%">
+            <option value="choose" selected="selected"></option>
+            <option value="Standard_Mail">Standard Mail</option>
+            <option value="Home Delivery">Home Delivery</option>
+            <option value="Self Pickup">Self Pickup</option>
+        </select>
+        <br />
+        <label for="terms">
+            <input type="checkbox" id="terms" name="terms" value="terms true" />I agree to the <a href="terms.html">Terms</a>
+        </label> &nbsp;
+        <label for="mail">
+            <input type="checkbox" id="mail" name="mail" value="mail true" />receive updates and offers via email.
+        </label>
+        <br />
+        <input class="button" type="submit" value="Submit" /> &nbsp;
+        <input class="button" type="reset" value="Reset" />
+
+    </form>
+</body>
+</html>

@@ -1,0 +1,111 @@
+﻿body {
+    .background_page {
+        background-size: cover;
+        background-position: center;
+        background-repeat: no-repeat;
+        
+        position: fixed;
+        z-index: -1;
+        filter: brightness(65%);
+        width:100%;
+        height:100%;
+    }
+}
+body {
+    margin:0;
+
+}
+#ruler {
+    background-color: #017b92;
+    width: 100%;
+    border-spacing: 0 0;
+    text-align: center;
+
+    td:hover {
+        background-color: #489fb5;
+
+        .rulerText {
+            color: #f4f9fa;
+        }
+    }
+
+    .page:hover {
+        background-color: #017b92;
+    }
+}
+table {
+    #purchase {
+        
+        table-layout: fixed;
+        
+    }
+}
+.rulerText {
+    text-decoration: none;
+    font-family: Fantasy;
+    font-size: 40px;
+    color: white;
+}
+p::selection, h1::selection {
+    color: white;
+    background-color: #017b92;
+}
+.form {
+    
+    justify-content: center;
+    align-items: center;
+    display: flex;
+    min-height: 70vh;
+    background-color: #f4f4f9;
+    flex-direction: column;
+    max-width: 400px;
+    margin: 40px auto;
+    border: 4px solid #017b92;
+    border-radius: 12px;
+    padding: 20px;
+    font-size: 20px;
+    font-family:Impact;
+
+}
+.button {
+    font-family: Impact;
+    font-size: 17px;
+    background-color: #017b92;
+    color:whitesmoke;
+    border-radius:5px;
+}
+#div_pro {
+    td, th, table {
+        border: 3px solid #A87E53;
+        border-collapse: collapse;
+        background-color: #017b92;
+    }
+
+    text-align: center;
+    color: white;
+    font-family: Aharoni;
+    align-items: center;
+    display: flex;
+    justify-content: center;
+}
+.img_about {
+    border: 5px solid #017b92;
+    border-radius: 10px;
+    width: 200px;
+    height: 200px;
+}
+.h1Page {
+    text-align: center;
+    font-family: Bahnschrift;
+    font-size: 60px;
+    text-decoration: underline;
+    color: #A87E53;
+}
+#pAbout {
+    text-align: center;
+    font-family: Bahnschrift;
+    font-size: 25px;
+    color: #A87E53;
+    font-weight: bold;
+    margin-top: 0;
+}
